@@ -42,4 +42,4 @@ If you encounter any issues, please open an issue on the GitHub repository or co
 
 ## License
 This project is released under the MIT License. See the `LICENSE` file in the repository for details.
-                                                 
+                                                  
